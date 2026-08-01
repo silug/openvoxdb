@@ -7,8 +7,8 @@ layout: default
 
 # Installing OpenVoxDB via Puppet module
 
-[module]: http://forge.puppet.com/puppetlabs/puppetdb
-[config_with_module]: ./configure.markdown#playing-nice-with-the-puppetdb-module
+[module]: http://forge.puppet.com/puppet/openvoxdb
+[config_with_module]: ./configure.markdown#playing-nice-with-the-openvoxdb-module
 
 You can install and configure all of OpenVoxDB's components and prerequisites
 (including OpenVoxDB itself, PostgreSQL, firewall rules on RedHat-like systems,
@@ -30,7 +30,7 @@ If you haven't done so already, you will need to do **one** of the following:
   your OpenVoxDB server and OpenVox Server.
 * If you don't use the OpenVox Platform repository, make the OpenVoxDB and
   OpenVoxDB-terminus packages available via your alternate installation strategy.
-  For the module install to succeed a command like `yum install puppetdb`, or the
+  For the module install to succeed a command like `yum install openvoxdb`, or the
   equivalent one that uses your system's package manager, needs to be able to
   succeed.
 
@@ -40,26 +40,26 @@ Using the normal methods for your site, assign the OpenVoxDB module's classes to
 your servers. You have three main options for deploying OpenVoxDB:
 
 * If you are installing OpenVoxDB on the same server as your OpenVox Server,
-  assign the `puppetdb` and `puppetdb::master::config` classes to it.
+  assign the `openvoxdb` and `openvoxdb::master::config` classes to it.
 * If you want to run OpenVoxDB on its own server with a local PostgreSQL
-  instance, assign the `puppetdb` class to it, and assign the
-  `puppetdb::master::config` class to your OpenVox Server. Make sure to set the
+  instance, assign the `openvoxdb` class to it, and assign the
+  `openvoxdb::master::config` class to your OpenVox Server. Make sure to set the
   class parameters as necessary.
 * If you want OpenVoxDB and PostgreSQL to each run on their own servers, assign
-  the `puppetdb::server` class and the `puppetdb::database::postgresql` classes
-  to different servers, and the `puppetdb::master::config` class to your OpenVox
+  the `openvoxdb::server` class and the `openvoxdb::database::postgresql` classes
+  to different servers, and the `openvoxdb::master::config` class to your OpenVox
   Server. Make sure to set the class parameters as necessary. You should also
   then enable an SSL connection between your PostgreSQL and OpenVoxDB's servers,
-  see [the module documentation for how to configure SSL](https://forge.puppet.com/modules/puppetlabs/puppetdb#enable-ssl-connections).
+  see [the module documentation for how to configure SSL](https://forge.puppet.com/modules/puppet/openvoxdb/readme#enable-ssl-connections).
   This configuration will use the OpenVox Agent certificates on both machines to
   authenticate and encrypt the database communication.
 
 Note: By default, the module sets up the OpenVoxDB dashboard to be accessible
 only via `localhost`. If you'd like to allow access to the OpenVoxDB dashboard
 via an external network interface, set the `listen_address` parameter on either
-of the `puppetdb` or `puppetdb::server` classes as follows:
+of the `openvoxdb` or `openvoxdb::server` classes as follows:
 
-    class { 'puppetdb':
+    class { 'openvoxdb':
         listen_address => 'example.foo.com'
     }
 

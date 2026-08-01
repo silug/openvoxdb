@@ -128,39 +128,39 @@ An example configuration file:
 
 ### Playing nice with the OpenVoxDB module
 
-If you [installed OpenVoxDB with the puppetlabs-puppetdb
+If you [installed OpenVoxDB with the puppet-openvoxdb
 module][module], OpenVoxDB's settings will be managed by OpenVox. Most
 of the settings you care about can be configured with the module's
 class parameters; see [the module's
-documentation](https://forge.puppetlabs.com/puppetlabs/puppetdb) for
+documentation](https://forge.puppetlabs.com/puppet/openvoxdb) for
 details.
 
 If you _do_ need to change those rare settings that the module doesn't
 manage, you can do the following:
 
 Create a new class in a new module (something like
-`site::puppetdb::server::extra`), declare any number of `ini_setting`
+`site::openvoxdb::server::extra`), declare any number of `ini_setting`
 resources as shown below, set the class to refresh the
-`puppetdb::server` class, and assign it to your OpenVoxDB server.
+`openvoxdb::server` class, and assign it to your OpenVoxDB server.
 
 ~~~ ruby
-    # Site-specific OpenVoxDB settings. Declare this class on any node that gets the puppetdb::server class.
-    class site::puppetdb::server::extra {
+    # Site-specific OpenVoxDB settings. Declare this class on any node that gets the openvoxdb::server class.
+    class site::openvoxdb::server::extra {
 
       # Restart the OpenVoxDB service if settings change
-      Class[site::puppetdb::server::extra] ~> Class[puppetdb::server]
+      Class[site::openvoxdb::server::extra] ~> Class[openvoxdb::server]
 
       # Get OpenVoxDB confdir
-      include puppetdb::params
-      $confdir = $puppetdb::params::confdir
+      include openvoxdb::params
+      $confdir = $openvoxdb::params::confdir
 
       # Set resource defaults
       Ini_setting {
         ensure  => present,
-        require => Class['puppetdb::server::validate_db'],
+        require => Class['openvoxdb::server::validate_db'],
       }
 
-      ini_setting {'puppetdb-extra-setting':
+      ini_setting {'openvoxdb-extra-setting':
         path    => "${confdir}/global.ini",
         section => 'global',
         setting => <some-extra-setting>,
