@@ -14,13 +14,13 @@ canonical: "/puppetdb/latest/api/query/v4/aggregate-event-counts.html"
 > **Experimental endpoint**: The aggregate-event-counts endpoint is designated
 > as experimental. It may be altered or removed in a future release.
 
-Puppet agent nodes submit reports after their runs, and the Puppet Server forwards these to PuppetDB. Each report includes:
+OpenVox agent nodes submit reports after their runs, and the OpenVox Server forwards these to OpenVoxDB. Each report includes:
 
 * Data about the entire run.
 * Metadata about the report.
 * Many _events,_ describing what happened during the run.
 
-After this information is stored in PuppetDB, it can be queried in various ways.
+After this information is stored in OpenVoxDB, it can be queried in various ways.
 
 * You can query **data about the run** and **report metadata** by making an HTTP request to the [`/reports`](./reports.markdown) endpoint.
 * You can query **data about individual events** by making an HTTP request to the [`/events`][events] endpoint.

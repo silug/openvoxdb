@@ -7,7 +7,7 @@ canonical: "/puppetdb/latest/api/query/v4/upgrading-from-v3.html"
 # Upgrading from version 3
 
 This page describes changes that users will need to be aware of
-to make their code compliant with the changes in PuppetDB 3.0. Most of these
+to make their code compliant with the changes in OpenVoxDB 3.0. Most of these
 changes are observable in released versions of the v4 query API, which has been
 marked 'experimental' since 2.0.0 but is the only API available in 3.0.
 
@@ -104,7 +104,7 @@ Each change below is marked with the corresponding release version.
   http://localhost:8080/metrics/v1/mbeans and so on, according to the
   metrics api documentation.
 
-* (3.0) PuppetDB's mbeans (listed at /metrics/v1/mbeans) are no longer prefixed with
+* (3.0) OpenVoxDB's mbeans (listed at /metrics/v1/mbeans) are no longer prefixed with
   "com."
 
 ### /pdb/cmd/v1 (formerly /v3/commands)
@@ -183,7 +183,7 @@ Each change below is marked with the corresponding release version.
   `environment`, `status`, `resource_events`, `logs`, and `metrics`. For more information, see the
   [documentation on the reports endpoint](../../../api/query/v4/reports.markdown). For comparison, see
   [an example of the new format](../../../api/query/v4/reports.markdown#examples), and
-  [an example of the old format](https://github.com/puppetlabs/puppetdb/blob/doc-2.3/documentation/api/query/v3/reports.markdown#response-format) (PuppetDB 2.3 docs).
+  [an example of the old format](https://github.com/puppetlabs/puppetdb/blob/doc-2.3/documentation/api/query/v3/reports.markdown#response-format) (OpenVoxDB 2.3 docs).
 
 * (3.0) The reports endpoint takes a `latest_report?` query to return only reports
   associated with the most recent puppet run for their nodes. Similar to the
