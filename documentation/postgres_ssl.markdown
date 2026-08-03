@@ -30,7 +30,7 @@ Using OpenVox certificates to secure your PostgreSQL server has the following be
 * Because your local OpenVox agent's certificate must be signed for OpenVox to work, you likely have an established workflow for getting these signed.
 * We also recommend this methodology for securing the HTTPS interface for OpenVoxDB.
 * You can remove the plaintext password from your OpenVoxDB config files if you
-    also [configure database authorization using agent certificates](#using-puppet-agent-certificates-for-database-authorization)
+    also [configure database authorization using agent certificates](#using-openvox-agent-certificates-for-database-authorization)
 
 To begin, configure your PostgreSQL server to use the host's OpenVox Server certificate and key. The location of these files can be found by using the following commands:
 

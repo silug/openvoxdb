@@ -8,21 +8,10 @@ subtitle: "Frequently asked questions"
 [maintaining_tuning]: ./maintain_and_tune.markdown
 [connect_puppet_apply]: ./connect_puppet_apply.markdown
 [support_guide]: ./pdb_support_guide.markdown
-[puppetdb3]: /puppetdb/3.2/migrate.html
 [threads]: ./configure.markdown#threads
 [concurrent-writes]: ./configure.markdown#concurrent-writes
 [mq metrics]: ./api/metrics/v2/jolokia.markdown#message-queue-metrics
 [java heap]: ./configure.markdown#configuring-the-java-heap-size
-
-## Can I migrate my data from ActiveRecord storeconfigs?
-
-Yes, but you must use OpenVoxDB 3.x to do so. Please consult the
-[OpenVoxDB 3.x documentiation][puppetdb3] for more details.
-
-## Can I migrate from an HSQL OpenVoxDB to PostgreSQL OpenVoxDB instance?
-
-Yes, but you must use OpenVoxDB 3.x to do so. Please consult the
-[Migrating Data][puppetdb3] for more information.
 
 ## The OpenVoxDB dashboard gives me a weird SSL error when I visit it. What gives?
 
@@ -46,7 +35,7 @@ give your browser a certificate signed by your OpenVox CA. Support for client
 certificates is varied between browsers, so it's preferred to connect over
 plain text, as outlined above.
 
-## Does OpenVoxDB support OpenVox apply?
+## Does OpenVoxDB support `puppet apply`?
 
 Yes. However, the setup is quite different from the normal OpenVox Server based setup, so
 [consult the documentation][connect_puppet_apply] for more details.
@@ -121,11 +110,10 @@ troubleshooting guide][support_guide].
 
 ## My OpenVox Server is running slower since I enabled OpenVoxDB. How can I profile it?
 
-OpenVox 3.x introduced a new profiling capability that we leveraged in the
-puppetdb-termini client code. By simply adding `profile=true` to your
-`puppet.conf`, you can enable detailed profiling of all aspects of OpenVox,
-including puppetdb-termini. For this to work, you must enable debugging on your
-OpenVox Server instance as well.
+The openvoxdb-termini client code includes profiling capability. By simply
+adding `profile=true` to your `puppet.conf`, you can enable detailed profiling
+of all aspects of OpenVox, including openvoxdb-termini. For this to work, you
+must enable debugging on your OpenVox Server instance as well.
 
 **Note:** We encourage all users to use common sense when working with profiling
 mechanisms. Using these tools will add more load, which can increase speed

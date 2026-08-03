@@ -85,7 +85,7 @@ The default value is true.
 ### `include_unchanged_resources` (PE only)
 
 > **Warning:** This setting is intended for use only in Puppet Enterprise (PE).
-> Using this setting without a PE OpenVoxDB package will only result in degraded
+> Using this setting without a PE PuppetDB package will only result in degraded
 > OpenVoxDB performance, and OpenVoxDB will not store the unchanged resources data.
 
 This setting tells the OpenVoxDB terminus whether or not it should include
@@ -93,11 +93,9 @@ unchanged resources data in a report when sending it to OpenVoxDB. If you do not
 want to store information about unchanged resources in a report, set this value
 to `false`.
 
-The default value in PE is true.
+The default value in PE is `true`.
 
 #### `sticky_read_failover`
-
-> **Note:** For use with Puppet Enterprise only.
 
 When using multiple `server_urls`, this flag can be set to `true` to cause queries to be made to the last OpenVoxDB instance that was successfully contacted.
 
@@ -105,16 +103,11 @@ The default value is false.
 
 #### `command_broadcast`
 
-> **Note:** For use with Puppet Enterprise only.
-
 When set to `true` in installations using multiple `server_urls`, commands are sent to all configured OpenVoxDB instances. 
 
-In open source OpenVox and PE versions earlier than 2016.5, the default setting is `false`. In PE 2016.5 and later, the default setting is `true`. 
-
+The default setting is `false`.
 
 #### `min_successful_submissions`
-
-> **Note:** For use with Puppet Enterprise only.
 
 When writing data (submitting commands) to OpenVoxDB, this is the minimum number of machines to which the command must be successfully sent to consider the write successful. If the configured number of machines cannot be reached, OpenVox runs will fail.
 

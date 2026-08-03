@@ -18,9 +18,9 @@ install `tzdata-java` manually and retry.
 
 ## Bugs and feature requests
 
-[tracker]: https://tickets.puppetlabs.com/browse/PDB
+[tracker]: https://github.com/OpenVoxProject/openvoxdb/issues
 
-OpenVoxDB's bugs and feature requests are managed in [OpenVox's issue tracker][tracker]. Search this database if you're having problems and please report any new issues to us!
+OpenVoxDB's bugs and feature requests are managed in [OpenVoxDB's issue tracker][tracker]. Search this database if you're having problems and please report any new issues to us!
 
 ## OpenVoxDB fact-contents queries take longer than usual
 
