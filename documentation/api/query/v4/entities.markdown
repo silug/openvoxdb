@@ -1,7 +1,7 @@
 ---
 title: "Entities"
 layout: default
-canonical: "/puppetdb/latest/api/query/v4/entities.html"
+canonical: "/openvoxdb/latest/api/query/v4/entities.html"
 ---
 
 # Entities

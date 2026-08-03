@@ -1,7 +1,7 @@
 ---
 title: "AST query language"
 layout: default
-canonical: "/puppetdb/latest/api/query/v4/ast.html"
+canonical: "/openvoxdb/latest/api/query/v4/ast.html"
 ---
 
 # AST query language

@@ -1,7 +1,7 @@
 ---
 title: "Debugging with remote REPL"
 layout: default
-canonical: "/puppetdb/latest/repl.html"
+canonical: "/openvoxdb/latest/repl.html"
 ---
 # Debugging with remote REPL
 

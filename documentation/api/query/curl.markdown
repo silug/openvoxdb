@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "API curl tips"
-canonical: "/puppetdb/latest/api/query/curl.html"
+canonical: "/openvoxdb/latest/api/query/curl.html"
 ---
 
 # API curl tips

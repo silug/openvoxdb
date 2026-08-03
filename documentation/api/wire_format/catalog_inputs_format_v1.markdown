@@ -1,7 +1,7 @@
 ---
 title: "Replace catalog inputs wire format, version 1 (experimental)"
 layout: default
-canonical: "/puppetdb/latest/api/wire_format/catalog_inputs_format_v1.html"
+canonical: "/openvoxdb/latest/api/wire_format/catalog_inputs_format_v1.html"
 ---
 
 # Replace catalog inputs wire format - v1 (experimental)

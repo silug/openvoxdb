@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "OpenVoxDB: Metrics API v2"
-canonical: "/puppetdb/latest/api/metrics/v2/jolokia.html"
+canonical: "/openvoxdb/latest/api/metrics/v2/jolokia.html"
 ---
 
 # Metrics API v2

@@ -1,7 +1,7 @@
 ---
 title: "Maintaining and tuning"
 layout: default
-canonical: "/puppetdb/latest/maintain_and_tune.markdown"
+canonical: "/openvoxdb/latest/maintain_and_tune.markdown"
 ---
 
 # Maintaining and tuning

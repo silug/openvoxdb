@@ -1,7 +1,7 @@
 ---
 title: "Known issues"
 layout: default
-canonical: "/puppetdb/latest/known_issues.html"
+canonical: "/openvoxdb/latest/known_issues.html"
 ---
 # Known issues
 

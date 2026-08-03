@@ -1,7 +1,7 @@
 ---
 title: "Setting up SSL for PostgreSQL"
 layout: default
-canonical: "/puppetdb/latest/postgres_ssl.html"
+canonical: "/openvoxdb/latest/postgres_ssl.html"
 ---
 # Setting up SSL for PostgreSQL
 ## Talking to PostgreSQL using SSL/TLS

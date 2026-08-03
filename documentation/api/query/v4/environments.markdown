@@ -1,7 +1,7 @@
 ---
 title: "Environments endpoint"
 layout: default
-canonical: "/puppetdb/latest/api/query/v4/environments.html"
+canonical: "/openvoxdb/latest/api/query/v4/environments.html"
 ---
 
 # Environments endpoint

@@ -1,7 +1,7 @@
 ---
 title: "Report wire format, version 8"
 layout: default
-canonical: "/puppetdb/latest/api/wire_format/report_format_v8.html"
+canonical: "/openvoxdb/latest/api/wire_format/report_format_v8.html"
 ---
 # Report wire format - v8
 ## Report interchange format

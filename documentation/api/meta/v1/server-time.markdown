@@ -1,7 +1,7 @@
 ---
 title: "Server time endpoint"
 layout: default
-canonical: "/puppetdb/latest/api/meta/v1/server-time.html"
+canonical: "/openvoxdb/latest/api/meta/v1/server-time.html"
 ---
 
 # Server time endpoint

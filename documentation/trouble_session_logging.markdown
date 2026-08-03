@@ -1,7 +1,7 @@
 ---
 title: "Troubleshooting: Session Logging"
 layout: default
-canonical: "/puppetdb/latest/trouble_session_logging.html"
+canonical: "/openvoxdb/latest/trouble_session_logging.html"
 ---
 # Troubleshooting: Session Logging
 ## What is Session Logging?

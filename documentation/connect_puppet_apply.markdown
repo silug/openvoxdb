@@ -1,7 +1,7 @@
 ---
 title: "Connecting standalone OpenVox nodes to OpenVoxDB"
 layout: default
-canonical: "/puppetdb/latest/connect_puppet_apply.markdown"
+canonical: "/openvoxdb/latest/connect_puppet_apply.markdown"
 ---
 
 # Connecting standalone OpenVox nodes to OpenVoxDB

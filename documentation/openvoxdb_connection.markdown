@@ -1,7 +1,7 @@
 ---
 title: "Configuring an OpenVox/OpenVoxDB connection"
 layout: default
-canonical: "/puppetdb/latest/puppetdb_connection.html"
+canonical: "/openvoxdb/latest/openvoxdb_connection.html"
 ---
 
 # Configuring an OpenVox/OpenVoxDB connection

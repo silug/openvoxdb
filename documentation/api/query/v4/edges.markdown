@@ -1,7 +1,7 @@
 ---
 title: "Edges endpoint"
 layout: default
-canonical: "/puppetdb/latest/api/query/v4/edges.html"
+canonical: "/openvoxdb/latest/api/query/v4/edges.html"
 ---
 # Edges endpoint
 

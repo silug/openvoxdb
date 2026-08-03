@@ -1,7 +1,7 @@
 ---
 title: "Configuring OpenVoxDB"
 layout: default
-canonical: "/puppetdb/latest/configure.html"
+canonical: "/openvoxdb/latest/configure.html"
 ---
 
 # Configuring OpenVoxDB

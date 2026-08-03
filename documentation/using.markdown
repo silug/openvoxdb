@@ -1,7 +1,7 @@
 ---
 title: "Using OpenVoxDB"
 layout: default
-canonical: "/puppetdb/latest/using.html"
+canonical: "/openvoxdb/latest/using.html"
 ---
 
 # Using OpenVoxDB

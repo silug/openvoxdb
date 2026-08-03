@@ -1,7 +1,7 @@
 ---
 title: "Versioning policy"
 layout: default
-canonical: "/puppetdb/latest/versioning_policy.html"
+canonical: "/openvoxdb/latest/versioning_policy.html"
 ---
 # Versioning policy
 

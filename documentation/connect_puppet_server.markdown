@@ -1,13 +1,13 @@
 ---
 title: "Connecting OpenVox Servers to OpenVoxDB"
 layout: default
-canonical: "/puppetdb/latest/connect_puppet_server.html"
+canonical: "/openvoxdb/latest/connect_puppet_server.html"
 ---
 
 # Connecting OpenVox Servers to OpenVoxDB
 
 [puppetdb_download]: https://github.com/OpenVoxProject/openvoxdb/releases
-[puppetdb_conf]: ./puppetdb_connection.markdown
+[puppetdb_conf]: ./openvoxdb_connection.markdown
 [routes_yaml]: https://docs.openvoxproject.org/openvox/latest/config_file_routes.html
 [exported]: https://docs.openvoxproject.org/openvox/latest/lang_exported.html
 [install_via_module]: ./install_via_module.markdown
@@ -16,7 +16,7 @@ canonical: "/puppetdb/latest/connect_puppet_server.html"
 [report]: ./api/query/v4/reports.markdown
 [store_report]: ./api/command/v1/commands.markdown#store-report-version-7
 [report_format]: ./api/wire_format/report_format_v5.markdown
-[puppetdb_server_urls]: ./puppetdb_connection.markdown#serverurls
+[puppetdb_server_urls]: ./openvoxdb_connection.markdown#serverurls
 [package_repos]: https://docs.openvoxproject.org/openvox/latest/install_linux.html
 
 

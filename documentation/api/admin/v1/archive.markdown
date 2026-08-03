@@ -1,7 +1,7 @@
 ---
 title: "Archive endpoint"
 layout: default
-canonical: "/puppetdb/latest/api/admin/v1/archive.html"
+canonical: "/openvoxdb/latest/api/admin/v1/archive.html"
 ---
 # Archive endpoint
 

@@ -1,7 +1,7 @@
 ---
 title: "Community projects and add-ons"
 layout: default
-canonical: "/puppetdb/latest/community_add_ons.html"
+canonical: "/openvoxdb/latest/community_add_ons.html"
 ---
 # Community add-ons
 

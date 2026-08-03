@@ -1,7 +1,7 @@
 ---
 title: "Deactivate node wire format, version 3"
 layout: default
-canonical: "/puppetdb/latest/api/wire_format/deactivate_node_format_v3.html"
+canonical: "/openvoxdb/latest/api/wire_format/deactivate_node_format_v3.html"
 ---
 
 # Deactivate node wire format - v3

@@ -1,7 +1,7 @@
 ---
 title: "Fact-contents endpoint"
 layout: default
-canonical: "/puppetdb/latest/api/query/v4/fact-contents.html"
+canonical: "/openvoxdb/latest/api/query/v4/fact-contents.html"
 ---
 
 # Fact-contents endpoint

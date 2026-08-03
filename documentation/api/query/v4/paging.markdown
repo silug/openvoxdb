@@ -1,7 +1,7 @@
 ---
 title: "Query paging"
 layout: default
-canonical: "/puppetdb/latest/api/query/v4/paging.html"
+canonical: "/openvoxdb/latest/api/query/v4/paging.html"
 ---
 # Query paging
 

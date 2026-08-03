@@ -1,7 +1,7 @@
 ---
 title: "OpenVoxDB: Catalog inputs endpoint"
 layout: default
-canonical: "/puppetdb/latest/api/query/v4/catalog_inputs.html"
+canonical: "/openvoxdb/latest/api/query/v4/catalog_inputs.html"
 ---
 
 # Catalog inputs endpoint

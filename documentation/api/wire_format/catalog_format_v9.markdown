@@ -1,7 +1,7 @@
 ---
 title: "Catalog wire format, version 9"
 layout: default
-canonical: "/puppetdb/latest/api/wire_format/catalog_format_v9.html"
+canonical: "/openvoxdb/latest/api/wire_format/catalog_format_v9.html"
 ---
 
 # Catalog wire format - v9

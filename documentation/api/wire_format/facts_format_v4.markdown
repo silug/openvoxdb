@@ -1,7 +1,7 @@
 ---
 title: "Facts wire format, version 4"
 layout: default
-canonical: "/puppetdb/latest/api/wire_format/facts_format_v4.html"
+canonical: "/openvoxdb/latest/api/wire_format/facts_format_v4.html"
 ---
 # Facts wire format - v4
 

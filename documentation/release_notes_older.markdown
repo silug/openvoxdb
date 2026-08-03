@@ -1,7 +1,7 @@
 ---
 title: "PuppetDB release notes"
 layout: default
-canonical: "/puppetdb/latest/release_notes.markdown"
+canonical: "/openvoxdb/latest/release_notes.markdown"
 ---
 
 [configure_postgres]: configure.markdown#using-postgresql

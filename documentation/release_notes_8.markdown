@@ -1,12 +1,12 @@
 ---
 title: "PuppetDB: Release notes"
 layout: default
-canonical: "/puppetdb/latest/release_notes.html"
+canonical: "/openvoxdb/latest/release_notes.html"
 ---
 
 [benchmark]: ./load_testing_tool.markdown
 [query-timeout-parameter]: ./api/query/v4/overview.markdown#url-parameters
-[terminus-config]: ./puppetdb_connection.markdown
+[terminus-config]: ./openvoxdb_connection.markdown
 
 ---
 

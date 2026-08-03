@@ -1,7 +1,7 @@
 ---
 title: "API query tutorial"
 layout: default
-canonical: "/puppetdb/latest/api/query/tutorial.html"
+canonical: "/openvoxdb/latest/api/query/tutorial.html"
 ---
 
 # API query tutorial

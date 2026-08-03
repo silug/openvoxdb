@@ -1,7 +1,7 @@
 ---
 title: "Query structure"
 layout: default
-canonical: "/puppetdb/latest/api/query/v4/query.html"
+canonical: "/openvoxdb/latest/api/query/v4/query.html"
 ---
 
 # Query structure

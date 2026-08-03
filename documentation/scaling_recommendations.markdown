@@ -1,7 +1,7 @@
 ---
 title: "Scaling recommendations"
 layout: default
-canonical: "/puppetdb/latest/scaling_recommendations.html"
+canonical: "/openvoxdb/latest/scaling_recommendations.html"
 ---
 # Scaling recommendations
 

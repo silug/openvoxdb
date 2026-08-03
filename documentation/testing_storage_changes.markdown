@@ -1,7 +1,7 @@
 ---
 title: "Testing storage changes"
 layout: default
-canonical: "/puppetdb/latest/testing_storage_changes.html"
+canonical: "/openvoxdb/latest/testing_storage_changes.html"
 ---
 # Testing storage changes
 In order to keeps OpenVoxDB's storage code nice and fast, we have developed some

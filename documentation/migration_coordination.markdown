@@ -1,7 +1,7 @@
 ---
 title: "Coordinating database migrations"
 layout: default
-canonical: "/puppetdb/latest/migration_coordination.html"
+canonical: "/openvoxdb/latest/migration_coordination.html"
 ---
 # Coordinating database migrations
 

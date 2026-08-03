@@ -1,7 +1,7 @@
 ---
 title: "Admin commands endpoint"
 layout: default
-canonical: "/puppetdb/latest/api/admin/v1/cmd.html"
+canonical: "/openvoxdb/latest/api/admin/v1/cmd.html"
 ---
 
 # Admin commands endpoint

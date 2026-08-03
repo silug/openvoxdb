@@ -1,7 +1,7 @@
 ---
 title: "Configure expiration wire format, version 1 (experimental)"
 layout: default
-canonical: "/puppetdb/latest/api/wire_format/configure_expiration_v1.html"
+canonical: "/openvoxdb/latest/api/wire_format/configure_expiration_v1.html"
 ---
 
 # Configure expiration wire format - v1 (experimental)

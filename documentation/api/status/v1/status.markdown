@@ -1,7 +1,7 @@
 ---
 title: "Status endpoint"
 layout: default
-canonical: "/puppetdb/latest/api/status/v1/status.html"
+canonical: "/openvoxdb/latest/api/status/v1/status.html"
 ---
 
 # Status endpoint

@@ -1,7 +1,7 @@
 ---
 title: "Version endpoint"
 layout: default
-canonical: "/puppetdb/latest/api/meta/v1/version.html"
+canonical: "/openvoxdb/latest/api/meta/v1/version.html"
 ---
 
 # Version endpoint
