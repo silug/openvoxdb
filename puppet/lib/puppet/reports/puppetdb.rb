@@ -9,7 +9,7 @@ Puppet::Reports.register_report(:puppetdb) do
 
   desc <<-DESC
   Send report information to OpenVoxDB via the REST API.  Reports are serialized to
-  JSON format, and then submitted to puppetdb using the '#{CommandStoreReport}'
+  JSON format, and then submitted to OpenVoxDB using the '#{CommandStoreReport}'
   command.
   DESC
 

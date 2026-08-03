@@ -35,7 +35,7 @@ OpenVoxDB's query [endpoints][entities].
 
 This document outlines the operator syntax for this query language.
 
-An easier to use alternative to this query language is the [OpenVox query language][pql], which is
+An easier to use alternative to this query language is the [Puppet query language][pql], which is
 largely based on the AST query language.
 
 ## Query strings

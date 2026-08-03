@@ -32,7 +32,7 @@ locally, or on a remote host that is listening for external cleartext
 connections from your machine, you can skip the ssh tunnel and visit either
 `http://localhost:8080` or `http://<puppetdb server>:8080` directly.
 
-OpenVoxDB uses this page to display a web-based dashboard with performance information and metrics, including its memory use, queue depth, command processing metrics, duplication rate, and query stats. It displays min/max/median of each metric over a configurable duration, as well as an animated SVG "sparkline" (a simple line chart that shows general variation). It also displays the current version of OpenVoxDB and checks for updates, showing a link to the latest package if your deployment is out of date.
+OpenVoxDB uses this page to display a web-based dashboard with performance information and metrics, including its memory use, queue depth, command processing metrics, duplication rate, and query stats. It displays min/max/median of each metric over a configurable duration, as well as an animated SVG "sparkline" (a simple line chart that shows general variation). It also displays the current version of OpenVoxDB.
 
 [![Screenshot of the performance dashboard](./images/perf-dash-small.png)](./images/perf-dash-large.png)
 

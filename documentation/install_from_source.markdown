@@ -16,7 +16,7 @@ This page describes how to install OpenVoxDB from source code, and how to run
 OpenVoxDB directly from source without installing.
 
 If possible, we recommend installing OpenVoxDB
-[with the puppetlabs-puppetdb module][module] or [from packages][packages];
+[with the puppet-openvoxdb module][module] or [from packages][packages];
 either approach will be easier than installing from source. However, if you are
 testing a new version, developing OpenVoxDB, or installing it on a system not
 supported with official packages, you will need to install OpenVoxDB from source.
@@ -25,9 +25,9 @@ supported with official packages, you will need to install OpenVoxDB from source
 
 Use your system's package tools to ensure that the following prerequisites are installed:
 
-* (Optional) OpenVox Server 2.x or newer
+* (Optional) OpenVox Server
 * A working OpenVox agent or server setup (for ssl-setup to succeed)
-* OpenFact, version 3 or newer
+* OpenFact
 * JDK 8 or newer
 * [Leiningen][]
 * Git (for checking out the source code)

@@ -20,7 +20,7 @@ There are a few different levels of versioning we have to consider when it comes
 
 Some general statements about this policy:
 
-* The API versioning policy only applies to versions after v3.
+* The API versioning policy only applies to versions after PuppetDB v3.
 * If it's not written down, one shouldn’t assume it to be true or false. We expect people to raise bugs on this policy if they find a matter that needs clarification and is not already covered.
 
 ## OpenVoxDB software
@@ -95,4 +95,4 @@ The [API commands][commands] documentation contains more concrete information ab
 
 ## Upgrades
 
-OpenVoxDB supports upgrading from prior releases. Upgrading ensures data and configuration information is preserved across releases. Upgrades are only supported from any previous release in the same major version or any release in the prior major version. As an example, it's safe to upgrade from 2.0.0 to 2.2.2, or from 1.6.0 to 2.2.2. We don't support upgrading from 1.6.0 straight to 3.0.0. Users in this situation will want to first upgrade from 1.6.0 to 2.2.2, then from 2.2.2 to 3.0.0.
+OpenVoxDB supports upgrading from prior releases. Upgrading ensures data and configuration information is preserved across releases. Upgrades are only supported from any previous release in the same major version or any release in the prior major version. As an example, it's safe to upgrade from PuppetDB 7 to OpenVoxDB 8, or from OpenVoxDB 8.4.0 to 8.9.0. We don't support upgrading from PuppetDB 7 straight to OpenVoxDB 9. Users in this situation will want to first upgrade to some OpenVoxDB 8 release, then from there to OpenVoxDB 9.

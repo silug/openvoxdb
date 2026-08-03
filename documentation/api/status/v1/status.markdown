@@ -7,11 +7,11 @@ canonical: "/puppetdb/latest/api/status/v1/status.html"
 # Status endpoint
 
 [curl]: ../curl.markdown#using-curl-from-localhost-non-sslhttp
-[status-api]: https://puppet.com/docs/pe/latest/status_api.html
+[status-api]: https://github.com/puppetlabs/trapperkeeper-status
 
-The `/status` endpoint implements the Puppet Labs Status API for coordinated
-monitoring of Puppet Labs services. See the [central documentation][status-api]
-for detailed information.
+The `/status` endpoint implements the status API used across OpenVox services
+for coordinated monitoring. See the [trapperkeeper-status
+documentation][status-api] for detailed information.
 
 ## `/status/v1/services/puppetdb-status`
 

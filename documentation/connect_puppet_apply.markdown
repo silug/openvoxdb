@@ -11,7 +11,7 @@ canonical: "/puppetdb/latest/connect_puppet_apply.markdown"
 [file]: https://docs.openvoxproject.org/openvox/latest/type.html#file
 [yumrepo]: https://docs.openvoxproject.org/openvox/latest/type.html#yumrepo
 [apt]: http://forge.puppetlabs.com/puppetlabs/apt
-[puppetdb_download]: http://downloads.puppetlabs.com/puppetdb
+[puppetdb_download]: https://github.com/OpenVoxProject/openvoxdb/releases
 [puppetdb_conf]: https://docs.openvoxproject.org/openvox/latest/config_file_puppetdb.html
 [routes_yaml]: https://docs.openvoxproject.org/openvox/latest/config_file_routes.html
 [exported]: https://docs.openvoxproject.org/openvox/latest/lang_exported.html
@@ -19,8 +19,6 @@ canonical: "/puppetdb/latest/connect_puppet_apply.markdown"
 [ssl_script]: ./maintain_and_tune.markdown#redo-ssl-setup-after-changing-certificates
 [settings_namespace]: https://docs.openvoxproject.org/openvox/latest/lang_facts_and_builtin_vars.html#puppet-master-variables
 [package_repos]: https://docs.openvoxproject.org/openvox/latest/install_linux.html
-
-> **Note:** To use OpenVoxDB, the nodes at your site must be running OpenVox version 3.8.1 or later.
 
 OpenVoxDB can be used with standalone OpenVox deployments where each node runs `puppet apply`. When connected to OpenVoxDB, `puppet apply` does the following:
 
@@ -82,10 +80,10 @@ Currently, OpenVox needs extra Ruby plugins in order to use OpenVoxDB. Unlike cu
 * First, ensure that the appropriate [OpenVox platform repository][package_repos]
   repository is enabled. You can use a [package][] resource to do this or the
   `apt::source` (from the [puppetlabs-apt][apt] module) and [`yumrepo`][yumrepo] types.
-* Next, use OpenVox to ensure that the `puppetdb-termini` package is installed:
+* Next, use OpenVox to ensure that the `openvoxdb-termini` package is installed:
 
 ~~~ ruby
-    package {'puppetdb-termini':
+    package {'openvoxdb-termini':
       ensure => installed,
     }
 ~~~

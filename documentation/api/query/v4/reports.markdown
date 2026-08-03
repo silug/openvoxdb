@@ -123,7 +123,8 @@ an error or not. Possible values include `explicitly_requested`, `on_failure`,
   runs.
 
 * `corrective_change`: (Boolean): a flag indicating whether any of the report's
-  events remediated configuration drift. This field is only populated in PE.
+  events remediated configuration drift. OpenVoxDB does not store corrective
+  changes, so this field is always null.
 
 * `latest_report?` (Boolean): return only reports associated with the most
   recent OpenVox run for each node. **Note:** this field does not appear in the
@@ -165,16 +166,9 @@ is of the form:
       "catalog_uuid": <string to identify the corresponding catalog>,
       "cached_catalog_status": <reason a cached catalog was used>,
       "resource_events": <expanded resource events>,
-      "resources" : <expanded resources (PE only)>
       "metrics" : <expanded metrics>,
       "logs" : <expanded logs>
     }
-
-> **Note: The `resources` field is only offered in Puppet Enterprise (PE)**
->
-> The response format in PE contains an additional field, `resources`, which
-> contains all the resource statuses for the OpenVox run corresponding to the
-> `report`, both changed and unchanged resources.
 
 Below, in `old_value` and `new_value`, any [rich data][rich_data]
 values will appear as readable strings.
@@ -365,42 +359,6 @@ Query for all reports:
         } ]
       }
     } ]
-
-You can retrieve the `resources` field as part of the data from the `reports`
-endpoint or using the child data endpoint.
-
-For example, the following query finds for all resources (changed and unchanged)
-for a report with hash `32c821673e647b0650717db467abc51d9949fd9a`:
-
-**Note: The following is for PE only**
-    curl -G http://localhost:8080/pdb/query/v4/reports/32c821673e647b0650717db467abc51d9949fd9a/resources
-
-    [
-       {
-          "file":"/home/wyatt/.puppet/manifests/site.pp",
-          "line":7,
-          "resource_title":"hiloo",
-          "timestamp":"2015-02-19T16:23:10.768Z",
-          "containment_path":[
-             "Stage[main]",
-             "Main",
-             "Notify[hiloo]"
-          ],
-          "resource_type":"Notify",
-          "message":"defined 'message' as 'hi world'",
-          "skipped":false,
-          "events":[
-             {
-                "property":"message",
-                "name": null,
-                "old_value":"absent",
-                "new_value":"hi world",
-                "status":"success",
-                "timestamp":"2015-02-19T16:23:10.768Z"
-             }
-          ]
-       }
-    ]
 
 Get counts of reports grouped by status:
 

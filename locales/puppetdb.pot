@@ -1,5 +1,5 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR Puppet <docs@puppet.com>
+# Copyright (C) YEAR Vox Pupuli; portions Copyright (C) Puppet, Inc.
 # This file is distributed under the same license as the puppetlabs.puppetdb package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: puppetlabs.puppetdb \n"
-"Report-Msgid-Bugs-To: docs@puppet.com\n"
+"Report-Msgid-Bugs-To: https://github.com/OpenVoxProject/openvoxdb/issues\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"

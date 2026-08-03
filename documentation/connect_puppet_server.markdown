@@ -6,7 +6,7 @@ canonical: "/puppetdb/latest/connect_puppet_server.html"
 
 # Connecting OpenVox Servers to OpenVoxDB
 
-[puppetdb_download]: http://downloads.puppetlabs.com/puppetdb
+[puppetdb_download]: https://github.com/OpenVoxProject/openvoxdb/releases
 [puppetdb_conf]: ./puppetdb_connection.markdown
 [routes_yaml]: https://docs.openvoxproject.org/openvox/latest/config_file_routes.html
 [exported]: https://docs.openvoxproject.org/openvox/latest/lang_exported.html
@@ -20,15 +20,12 @@ canonical: "/puppetdb/latest/connect_puppet_server.html"
 [package_repos]: https://docs.openvoxproject.org/openvox/latest/install_linux.html
 
 
-> Note: To use OpenVoxDB, your site's OpenVox Server(s) must be running
-> OpenVox version 5.0.0 or later.
-
 After OpenVoxDB is installed and running, configure your OpenVox Server to use it. When properly connected to OpenVoxDB, the OpenVox Server does the following:
 
 * Send every node's catalog, facts, and reports to OpenVoxDB
 * Query OpenVoxDB when compiling node catalogs that collect [exported resources][exported]
 
-> Note: if you've [installed OpenVoxDB using the OpenVoxDB module][install_via_module], then the `puppetdb::master::config` class is taking care of all of this for you.
+> Note: if you've [installed OpenVoxDB using the OpenVoxDB module][install_via_module], then the `openvoxdb::master::config` class is taking care of all of this for you.
 
  **Working on your OpenVox Server(s),** follow all of the instructions below:
 
@@ -38,9 +35,9 @@ Currently, OpenVox Servers need additional Ruby plug-ins in order to use OpenVox
 
 ### On platforms with packages
 
-[Enable the OpenVox Platform package repository][package_repos] and then install the `puppetdb-termini` package:
+[Enable the OpenVox Platform package repository][package_repos] and then install the `openvoxdb-termini` package:
 
-    $ sudo puppet resource package puppetdb-termini ensure=latest
+    $ sudo puppet resource package openvoxdb-termini ensure=latest
 
 ### On platforms without packages
 

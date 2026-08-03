@@ -39,8 +39,8 @@ To start using OpenVoxDB today:
 
 ## Version note
 
-This documentation covers OpenVoxDB 8, which adds several new features and
-contains some breaking changes since OpenVoxDB 7.
+This documentation covers the current version of OpenVoxDB, which adds
+several new features and contains some breaking changes since PuppetDB 7.
 
 [See the release notes][releasenotes] for information on all
 changes.
@@ -117,7 +117,7 @@ distribution, compatible versions of Postgres can be installed from the PGDG
 information.
 
 You can also install a compatible version of Postgres using the
-[puppetlabs-puppetdb module][install_via_module].
+[puppet-openvoxdb module][install_via_module].
 
 ### Robust Hardware
 

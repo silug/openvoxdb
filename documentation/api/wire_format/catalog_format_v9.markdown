@@ -106,8 +106,7 @@ the catalog. This field may be `null`.
 #### `job_id`
 
 String. A string used to match the catalog with an OpenVox job, intended for
-usage by the Puppet Enterprise Orchestration service. This field may be
-`null`.
+usage by an orchestration service. This field may be `null`.
 
 #### `producer_timestamp`
 

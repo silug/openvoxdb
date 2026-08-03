@@ -78,7 +78,7 @@ The most common URL parameter is `query`, which lets you define the set of resul
 There are two query languages available in OpenVoxDB, consult the documentation for each for more details.
 
 * [AST query language][ast]: a JSON based query language.
-* [OpenVox query language][pql]: a new query language designed for human users to simplify
+* [Puppet query language][pql]: a query language designed for human users to simplify
   querying over the legacy AST language.
 
 A complete query string describes a comparison operation. When submitting a query, OpenVoxDB will check every _possible_
@@ -99,7 +99,7 @@ All queries return data with a content type of `application/json`. Each endpoint
 
 ### Rich data
 
-OpenVox 6 supports
+OpenVox supports
 [rich_data](https://github.com/puppetlabs/puppet-specifications/blob/master/language/types_values_variables.md#richdata)
 types like Timestamp and SemVer, and enables rich data by default.
 When rich data is enabled, readable string representations of rich

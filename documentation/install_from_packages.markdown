@@ -12,7 +12,7 @@ layout: default
 [configure_jetty]: ./configure.markdown#jetty-http-settings
 [requirements]: ./overview.markdown#standard-install-rhel-centos-debian-and-ubuntu
 [install_module]: ./install_via_module.markdown
-[module]: http://forge.puppet.com/puppetlabs/puppetdb
+[module]: https://forge.puppet.com/puppet/openvoxdb
 [postgres_ssl]: ./postgres_ssl.markdown
 [package_repos]: https://docs.openvoxproject.org/openvox/latest/install_linux.html
 [known-issues]: ./known_issues.markdown
@@ -82,7 +82,7 @@ If you didn't already use it to install OpenVox, you will need to
 
 Use OpenVox to install OpenVoxDB:
 
-    $ sudo puppet resource package puppetdb ensure=latest
+    $ sudo puppet resource package openvoxdb ensure=latest
 
 ## Step 4: Configure database
 

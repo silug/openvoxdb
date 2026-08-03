@@ -298,7 +298,7 @@ class Puppet::Resource::Catalog::Puppetdb < Puppet::Indirector::REST
         # Resources with composite namevars can't be referred to by
         # anything other than their title when declaring
         # relationships. Trying to snag the :alias for these resources
-        # will only return _part_ of the name (a problem with OpenVox
+        # will only return _part_ of the name (a problem with Puppet
         # proper), so skipping the adding of aliases for these resources
         # is both an optimization and a safeguard.
         next if real_resource.key_attributes.count > 1
@@ -434,7 +434,7 @@ class Puppet::Resource::Catalog::Puppetdb < Puppet::Indirector::REST
                 #
                 # Primarily we are trying to catch the non-capitalized resourceref
                 # case problem here: http://projects.puppetlabs.com/issues/19474
-                # Once that problem is solved and older versions of OpenVox that have
+                # Once that problem is solved and older versions of Puppet that have
                 # the bug are no longer supported we can probably remove this code.
                 unless other_ref =~ /^[A-Z][a-z0-9_]*(::[A-Z][a-z0-9_]*)*\[.*\]/m
                   rel = edge_to_s(resource_hash_to_ref(resource_hash), other_ref, param)

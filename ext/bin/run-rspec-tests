@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # Run Ruby rspec tests on Ruby code in puppet/ directory
-# Requires single argument, an OpenVox version number like 6.27.0
+# Requires single argument, an OpenVox version number like 8.24.2
 
 set -uxeo pipefail
 

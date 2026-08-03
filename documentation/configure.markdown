@@ -16,7 +16,6 @@ canonical: "/puppetdb/latest/configure.html"
 [migration-coordination]: ./migration_coordination.markdown
 [module]: ./install_via_module.markdown
 [puppetdb.conf]: ./connect_puppet_server.markdown#edit-puppetdbconf
-[ha]: ./ha.markdown
 [node-ttl]: #node-ttl
 [admin-cmd]: ./api/admin/v1/cmd.markdown
 [query-timeout-parameter]: ./api/query/v4/overview.markdown#url-parameters
@@ -132,7 +131,7 @@ If you [installed OpenVoxDB with the puppet-openvoxdb
 module][module], OpenVoxDB's settings will be managed by OpenVox. Most
 of the settings you care about can be configured with the module's
 class parameters; see [the module's
-documentation](https://forge.puppetlabs.com/puppet/openvoxdb) for
+documentation](https://forge.puppet.com/puppet/openvoxdb) for
 details.
 
 If you _do_ need to change those rare settings that the module doesn't
@@ -198,15 +197,6 @@ directory of the source.
 You can edit the logging configuration file while OpenVoxDB is running,
 and it will automatically react to changes after a few seconds.
 
-### `update-server`
-
-The URL to query when checking for newer versions; defaults to
-`https://updates.puppetlabs.com/check-for-updates`. Overriding this
-setting may be useful if your OpenVoxDB server is firewalled and can't
-make external HTTP requests. In this case you can configure a proxy
-server to send requests to the `updates.puppetlabs.com` URL and
-override this setting to point to your proxy server.
-
 ## `[puppetdb]` settings
 
 The `[puppetdb]` section is used to configure OpenVoxDB
@@ -242,9 +232,8 @@ the `query-timeout-default` description for additional information.
 At the moment, this limit only applies to the `/pdb//query/..`
 endpoints.
 
-Note that this maximum does not apply to OpenVoxDB sync
-queries (with `origin=puppet:puppetdb-sync-*`).  They specify their
-own timeouts related to the sync `entity-time-limit`.
+Note that this maximum does not apply to queries with
+`origin=puppet:puppetdb-sync-*`, which specify their own timeouts.
 
 ### `certificate-allowlist`
 
@@ -886,73 +875,6 @@ incurs a penalty in data transfer speed and size. Users may override this
 setting on a per-query basis by supplying a `?pretty=` parameter in the URL,
 valued `true` or `false`.
 
-## `[sync]` settings (Puppet Enterprise only)
-
-The `[sync]` section of the OpenVoxDB configuration file is used to configure
-synchronization for a high-availability system. See
-the [HA configuration guide][ha] for complete system configuration instructions.
-
-### `remotes`
-
-The `remotes` configuration key indicates that OpenVoxDB should poll a remote
-OpenVoxDB server for changes. When it finds changed or updated records on that
-server, it will download the records and submit them to the local command queue.
-
-In the configuration file, you specify a `remote` for each server you want to
-pull data from. It is perfectly reasonable, and expected, for two servers to
-pull data from each other. For each remote, you must provide:
-
- - The remote server url. This is a root url which should include the protocol
-   and port to use (eg. "https://puppetdb.myco.net:8081"). The protocol is
-   mandatory and must be either "http" or "https". If the port is not provided,
-   it will default to `8080` for http and `8081` for https.
-
- - The interval at which to poll the remote server for new data. This is
-   formatted as a timespan with units (e.g. '2m'). See the
-   [node-ttl documentation][node-ttl] for further reference.
-
-You should not configure OpenVoxDB to sync with itself.
-
-### `entity-time-limit`
-
-Set the maximum time that an entity can sync for (default: `"30m"`). OpenVoxDB
-syncs one entity (`catalogs`, `factsets`, `reports`, and `nodes`) at a time.
-While the sync is running it keeps a query open on the PostgreSQL database that
-will prevent the removal of old rows. If that connection is open long enough,
-it can degrade database performance. You shouldn't need to modify this setting
-unless you are experiencing an issue.
-
-### `initial-report-threshold`
-
-OpenVoxDB's initial sync, which occurs during startup, will only sync reports
-newer than `initial-report-threshold` (default: `"0s"`). While starting up,
-OpenVoxDB will not respond to queries or accept command submissions, so this can
-be used to get OpenVoxDB online faster, at the expense that it could return query
-responses that are not up to date. Subsequent periodic syncs will transfer the
-remaining data.
-
-#### HOCON
-
-If you are using HOCON to configure OpenVoxDB, use the following structure in
-your .conf file:
-
-    sync: {
-      remotes: [{server_url: "https://remote-puppetdb.myco.net:8081",
-                 interval: 2m}]
-    }
-
-#### ini
-
-If you are using a .ini file to configure OpenVoxDB, use the following structure:
-
-    [sync]
-    server_urls = https://remote-puppetdb.myco.net:8081
-    intervals = 2m
-
-Multiple values may be provided by comma-separating them, with no whitespace.
-You must have exactly the same number of entries in the `server_urls` and
-`intervals` values.
-
 ## Experimental environment variables
 
 > *Note*: these settings are experimental and are likely to be altered
@@ -980,13 +902,6 @@ Controls how many milliseconds OpenVoxDB's fact path garbage collection
 process will wait for the lock it needs.  When set to `0` it will wait
 forever (the default), and when set to `system`, it won't specify
 any timeout, deferring to PostgreSQL's configuration.
-
-### `PDB_EXT_INTERRUPT_LINGERING_SYNC_PULL` (Puppet Enterprise only)
-
-Can be set to `true` (the default) or `false`.  When true, will
-attempt to interrupt the thread performing sync when the
-[`entity-time-limit`](#entity-time-limit) is exceeded during a sync
-attempt, in addition to the normal periodic checks for for a timeout.
 
 ### `PDB_GC_QUERY_BULLDOZER_TIMEOUT_MS`
 

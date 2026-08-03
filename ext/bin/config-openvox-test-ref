@@ -5,7 +5,7 @@
 # With one argument, uses argument as OpenVox version
 # Creates a symlink to bundler-installed OpenVox repo at vendor/puppet used for testing
 # Ex: config-openvox-test-ref
-# Ex: config-openvox-test-ref 6.27.0
+# Ex: config-openvox-test-ref 8.24.2
 
 set -euo pipefail
 

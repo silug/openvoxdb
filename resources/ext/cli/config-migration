@@ -23,7 +23,7 @@ function usage() {
   echo
   echo "This tool will attempt to copy the necessary OpenVoxDB config files into "\
        "place for use by the OpenVoxDB HTTPS service. It updates the pathing of "\
-       "the files to align with new path expectations in the OpenVoxDB 3 series. "\
+       "the files to align with new path expectations in the PuppetDB 3 series. "\
        "It will ensure the config files contain either existing edits or up "\
        "to date default settings. If the default settings are changed, the script "\
        "will also migrate any associated data into the new default location."
@@ -292,6 +292,6 @@ for old_ini_file in "${old_ini_files[@]}" ; do
 done
 
 echo "Modifications may have been made to OpenVoxDB config files. To ensure these changes have been picked up, please do the following: "
-echo "  1) upgrade the puppetdb-termini package"
+echo "  1) upgrade the openvoxdb-termini package"
 echo "  2) restart the puppetdb service"
 echo "  3) restart the puppetserver service"

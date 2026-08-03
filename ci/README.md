@@ -117,9 +117,6 @@ Given two git tags, prints out a list of contributors who authored commits in th
 ### `ext/bin/render-pdb-schema`
 Creates an SVG graph of the OpenVoxDB PostgreSQL schema for educational purposes. Requires postgresql-autodoc and graphiz.
 
-### `ext/bin/tag-release`
-Automates the release tagging process for OpenVoxDB. This script tags and pushes both release branches for FOSS and extensions (four total branches) at once.
-
 ### `pdb`
 In top-level of source tree. Starts an existing OpenVoxDB uberjar and passes all arguments. Allows overriding of Bouncy Castle jars.
 
@@ -135,37 +132,3 @@ Runs tests on a prepared CI machine.
 
 ###  `.github/workflows/main.yml`
 On pull request and push runs core, external, integration, and rspec tests on MacOS machines. Also runs lint test on an Ubuntu machine.
-
-### `.github/workflows/docs_test.yml`
-On pull request runs `dita` doc-building command and tests for failure.
-
-### `.github/workflows/docs_publish.yml`
-On push to `doc-latest` or `doc-6.y` builds and uploads docs to Puppet's s3 bucket which gets used by puppet.com/docs.
-
-### `.github/workflows/snyk.yml`
-On push to `6.x` and `main`, run Snyk security scanning tests.
-
-### `doc/pipelines/enterprise.md`
-Overview of whole Jenkins setup. Documents global parameters which can be used by any project.
-
-### `doc/pipelines/puppetdb.md`
-Overview of PuppetDB Jenkins setup. Documents PuppetDB-specific parameters.
-
-### `jenkii/enterprise/projects/puppetdb.yaml`
-Defines the PuppetDB projects.
-
-### `resources/job-groups/puppetdb.yaml`
-Defines the PuppetDB job groups.
-
-## Docker
-
-PuppetDB is published as [Docker image](https://hub.docker.com/r/puppet/puppetdb), although supporting it is not currently a priority.
-
-### `docker/Makefile`
-- prep: Git fetches all latest commits and tags
-- lint: Lints `docker/puppetdb/Dockerfile` with `hadolint`
-- build: Builds image with `docker buildx`
-- test: Runs Ruby rspec tests
-- push-image: Push docker image to dockerhub
-- push-readme: Update dockerhub README
-- publish: Runs push-image and push-readme

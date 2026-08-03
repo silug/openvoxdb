@@ -116,8 +116,7 @@ in your hash; the environment variable names are the same but uppercased
 
 * `:puppetdb_package_build_host` (`PUPPETDB_PACKAGE_BUILD_HOST`) : This specifies
   the hostname where the final packages built by the packaging job are available.
-  This should typically not need to be overridden, as it defaults to the
-  well-known host name provided by our release engineering team.
+  This should typically not need to be overridden.
 
 * `:puppetdb_package_repo_host` (`PUPPETDB_PACAKGE_REPO_HOST`): This specifies
   the hostname where the final apt/yum repos will be deployed and accessible to

@@ -96,8 +96,8 @@ it. For example, a git sha. This field may be `null`.
 
 ### `job_id`
 
-String. A string used to match a report to an OpenVox run initiated by the OpenVox
-Enterprise Orchestrator.
+String. A string used to match a report to an OpenVox run initiated by an
+orchestration service. This field may be `null`.
 
 ### `cached_catalog_status`
 

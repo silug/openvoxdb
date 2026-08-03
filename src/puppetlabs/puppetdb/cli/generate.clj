@@ -131,12 +131,12 @@
 
    #### Unchanged Resources
 
-   In OpenVox 8, by default, the agent no longer includes unchanged resources in
+   In Puppet 8, by default, the agent no longer includes unchanged resources in
    the report, reducing its size.
 
    The generate tool also does this by default, but you can set
    --no-exclude-unchanged-resources to instead include unchanged resources in
-   every report (for default OpenVox 7 behavior, for example).
+   every report (for default Puppet 7 behavior, for example).
 
    #### Logs
 

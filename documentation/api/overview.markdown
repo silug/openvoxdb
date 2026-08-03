@@ -32,7 +32,7 @@ OpenVoxDB's data can be queried with a REST API.
 
 * [Specification of the general query structure](./query/v4/query.markdown)
 * [AST query language][ast]
-* [OpenVox query language][pql]
+* [Puppet query language][pql]
 * [Query tutorial](./query/tutorial.markdown)
 * [Curl tips](./query/curl.markdown)
 

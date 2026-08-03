@@ -7,7 +7,7 @@ layout: default
 
 # Installing OpenVoxDB via Puppet module
 
-[module]: http://forge.puppet.com/puppet/openvoxdb
+[module]: https://forge.puppet.com/puppet/openvoxdb
 [config_with_module]: ./configure.markdown#playing-nice-with-the-openvoxdb-module
 
 You can install and configure all of OpenVoxDB's components and prerequisites

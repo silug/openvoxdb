@@ -72,8 +72,8 @@ The below fields are allowed as filter criteria and are returned in all response
   report for the node contained noop events.
 
 * `latest_report_corrective_change` (boolean): a flag indicating whether the latest
-  report for the node included events that remediated configuration drift. This
-  field is only populated in PE.
+  report for the node included events that remediated configuration drift.
+  OpenVoxDB does not store corrective changes, so this field is always null.
 
 * `cached_catalog_status` (string): Cached catalog status of the
   last puppet run for the node. Possible values are `explicitly_requested`,

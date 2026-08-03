@@ -18,7 +18,7 @@ layout: default
 [cli_install]: ../../pdb_client_tools.markdown
 [examples]: ./examples-pql.markdown
 
-This page walks through the construction of several types of OpenVox
+This page walks through the construction of several types of Puppet
 Query Language (PQL) queries. We use the **version 4 API** in all examples.
 
 Other resources you may also find useful include:

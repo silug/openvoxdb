@@ -361,7 +361,7 @@ module PuppetDBExtensions
   end
 
   # This accounts for packages we added _after_ we released the oldest
-  # supported version of OpenVoxDB. Its version must be available in the
+  # supported version of PuppetDB. Its version must be available in the
   # platform version returned by puppet_repo_version above
   def oldest_supported
     # account for bionic/rhel8 not having build before certain versions

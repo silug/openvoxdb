@@ -103,7 +103,7 @@ module Puppet::Util::Puppetdb
 
   # Profile a block of code and log the time it took to execute.
   #
-  # This outputs logs entries to the OpenVox masters logging destination
+  # This outputs logs entries to the OpenVox Server's logging destination
   # providing the time it took, a message describing the profiled code
   # and a leaf location marking where the profile method was called
   # in the profiled hierachy.
